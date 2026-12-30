@@ -15,3 +15,5 @@ We issue the following corrections to the CVPR 2026 camera-ready version of *MoC
 2. **Page 8, Table 5:** Corrected a typographical error in the SRA standard deviation of `Ours` from `26.37±0.002` to `26.37±0.02` to match Table 1.
 
 These corrections do not alter the core conclusions of the paper regarding the long-horizon stability of MoCoDiff.
+
+Update Status: An updated arXiv version and a formal erratum request to CVF Open Access are currently in progress. Due to arXiv endorsement/submission processing, the corrected results are posted here first for immediate transparency.
